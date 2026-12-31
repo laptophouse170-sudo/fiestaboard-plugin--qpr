@@ -1,0 +1,62 @@
+{
+  "id": "qpr",
+  "name": "QPR",
+  "version": "1.0.0",
+  "description": "QPR fixtures, results, table and live scores",
+  "author": "Bob",
+  "icon": "puzzle",
+  "category": "sports",
+  "documentation": "README.md",
+  "min_refresh_seconds": 60,
+  "settings_schema": {
+    "type": "object",
+    "required": [],
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "title": "Enabled",
+        "default": false
+      },
+      "refresh_seconds": {
+        "type": "integer",
+        "title": "Refresh (seconds)",
+        "default": 60,
+        "minimum": 60
+      },
+      "minutes_before": {
+        "type": "integer",
+        "title": "Match mode: minutes before kick-off",
+        "default": 30
+      },
+      "minutes_after": {
+        "type": "integer",
+        "title": "Show full time until (minutes after kick-off)",
+        "default": 180
+      },
+      "live_mode": {
+        "type": "string",
+        "title": "Live display",
+        "enum": [
+          "auto",
+          "detail",
+          "scores"
+        ],
+        "default": "auto"
+      }
+    }
+  },
+  "variables": {
+    "simple": {
+      "block": {
+        "description": "Whole board",
+        "type": "string",
+        "max_length": 60
+      },
+      "mode": {
+        "description": "Current mode",
+        "type": "string",
+        "max_length": 10
+      }
+    }
+  }
+}
